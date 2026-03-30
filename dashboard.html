@@ -1,0 +1,46 @@
+<!-- ================= DASHBOARD.HTML ================= -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UBB Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="dashboard-layout">
+  <aside class="sidebar">
+    <h2>UBB</h2>
+    <a href="#">Dashboard</a>
+    <a href="#">Accounts</a>
+    <a href="#">Transfers</a>
+    <a href="#">Payments</a>
+    <a href="#">Cards</a>
+    <a href="index.html">Logout</a>
+  </aside>
+  <main class="dashboard-main">
+    <h1>Welcome back</h1>
+    <div class="balance-cards">
+      <div class="balance-card blue">
+        <h3>Checking</h3>
+        <p>$4,250.00</p>
+      </div>
+      <div class="balance-card purple">
+        <h3>Savings</h3>
+        <p>$12,980.00</p>
+      </div>
+      <div class="balance-card green">
+        <h3>Credit Card</h3>
+        <p>$1,200 Used</p>
+      </div>
+    </div>
+    <h2>Recent Transactions</h2>
+    <table class="transactions">
+      <tr><th>Date</th><th>Merchant</th><th>Amount</th></tr>
+      <tr><td>Mar 26</td><td>Amazon</td><td class="negative">-$89.99</td></tr>
+      <tr><td>Mar 25</td><td>Salary</td><td class="positive">+$2,400</td></tr>
+      <tr><td>Mar 23</td><td>Starbucks</td><td class="negative">-$6.40</td></tr>
+      <tr><td>Mar 22</td><td>Netflix</td><td class="negative">-$15.99</td></tr>
+    </table>
+  </main>
+</div>
+</body>
+</html>
